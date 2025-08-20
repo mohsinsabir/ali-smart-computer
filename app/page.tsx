@@ -149,7 +149,7 @@ export default function HomePage() {
       <div className="bg-[#1C1C84] text-white py-2">
         <div className="max-w-7xl mx-auto px-4 flex justify-between items-center text-sm">
           <div className="flex items-center space-x-4">
-            <span>Welcome to Ali Computers!</span>
+            <span>Welcome to Ali Smart Computers!</span>
             <span>Free Shipping on orders over Rs. 5000</span>
           </div>
           <div className="flex items-center space-x-4">
@@ -172,7 +172,7 @@ export default function HomePage() {
               <div className="bg-[#1C1C84] p-2 rounded">
                 <Cpu className="h-6 w-6 text-white" />
               </div>
-              <span className="font-bold text-2xl text-[#1C1C84]">Ali Computers</span>
+              <span className="font-bold text-2xl text-[#1C1C84]">Ali Smart Computers</span>
             </Link>
 
             {/* Search Bar */}
@@ -240,7 +240,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
-              <h1 className="text-4xl md:text-5xl font-bold mb-4">Pakistan's #1 Computer Store</h1>
+              <h1 className="text-4xl md:text-5xl font-bold mb-4">Gilgit's #1 Computer Store</h1>
               <p className="text-xl mb-6 opacity-90">
                 Best prices on laptops, processors, gaming gear & more. Free delivery nationwide!
               </p>
@@ -408,16 +408,19 @@ export default function HomePage() {
       </section>
 
       {/* Footer */}
-       {/* Minimalistic Footer */}
+      {/* Minimalistic Footer */}
       <footer className="py-8" style={{ backgroundColor: "#1C1C84" }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex items-center space-x-2 mb-4 md:mb-0">
               <Cpu className="h-6 w-6 text-white" />
-              <span className="font-bold text-lg text-white">Ali Computers</span>
+              <span className="font-bold text-lg text-white">Ali Smart Computers</span>
             </div>
             
-            <p className="text-white text-sm">&copy; 2024 Ali Computers. All rights reserved.</p>
+            <p className="text-white text-sm">&copy; 2024 Ali Smart Computers. All rights reserved.</p>
           </div>
         </div>
       </footer>
+    </div>
+  )
+}

@@ -5,9 +5,9 @@ import { GeistMono } from "geist/font/mono"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Ali Computers - Pakistan's #1 Online Computer Store",
+  title: "Ali Smart Computers - Gilgit's #1 Online Computer Store",
   description:
-    "Shop laptops, processors, gaming gear & computer accessories online in Pakistan. Best prices, free delivery, official warranty. Ali Computers - Your trusted tech partner.",
+    "Shop laptops, processors, gaming gear & computer accessories online in Pakistan. Best prices, free delivery, official warranty. Ali Smart Computers - Your trusted tech partner.",
   generator: "v0.app",
 }
 
